@@ -22,7 +22,7 @@ const services = [
   }
 ];
 
-const ServicesSection = () => {
+ const ServicesSection = () => {
   const [visibleItems, setVisibleItems] = useState<Set<number>>(new Set());
   const observerRef = useRef<IntersectionObserver | null>(null);
 
